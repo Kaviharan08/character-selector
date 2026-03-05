@@ -1,5 +1,5 @@
 // 1. The list of names from your assignment
-const characters = ["Garfiled","odie", "Ben 10", "bigchil", "Alien x", "diamondhead"];
+const characters = ["Garfiled","odie", "Ben 10", "bigchil"];
 
 // 2. Reference the HTML elements
 const dropdown = document.getElementById('characterDropdown');
